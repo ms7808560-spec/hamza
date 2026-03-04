@@ -1,0 +1,265 @@
+/*div{
+    height: 100px;
+    width: 50;
+    background-color: blue;
+    border-width: 2px;
+    border-style: dashed;
+    text-align:center;
+    
+}
+    */
+    /*
+h2{
+text-transform: capitalize;
+background-color: blueviolet;
+border-style: double;
+border-width: 10px;
+text-align: center;
+}
+p{
+    height: 100;
+    width: 100;
+    padding: 50px;
+    margin-top: 50;
+    margin_-right: 100px;
+    background-color: aquamarine;
+    border: 2pxpx;
+    border-style: solid;
+    border-color: gold;
+    text-decoration: underline;
+}
+
+h1{
+    height: 100;
+    width: 100;
+    background-color: aqua;
+    border-width: 5px;
+    border-color: green;
+    border-style: groove;
+}
+/*div{
+    height: 100;
+    width: 100;
+    background-color: blueviolet;
+    border-radius: 10px;
+    padding-left: 25px;
+    padding-bottom: 20px;
+    padding-top: 3opx;
+    padding-right: 50px;
+    margin-bottom: 50px;*/
+/*div{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border-radius: 50%;
+}*/
+/*
+* {
+    padding: 0;
+    margin: 0;
+    color:white;
+}
+#nav {
+    height: 50px;
+    background-color: #0f1111
+
+
+}
+#logo{
+    color: yellow;
+    font-size: 25px;
+}
+button{
+    color:yellow
+}
+a{
+margin-right: 150px;
+}*/
+/*
+div{
+    background-color: blue;
+    height: 100px;
+    width: 100px;
+    margin: -8%;
+    display: inline-block;
+}
+#box1{
+    color: red;
+   margin: -10;
+    background-color: brown;
+height: -10;
+width: -10;
+}
+#box2 {
+    margin:-8 ;
+    background-color: black;
+    height: -8;
+    width: -8;
+  
+}
+#box3{
+    margin: -6;
+    background-color: aliceblue;
+    height: -6;
+    width: -6;
+  
+}
+#box4{
+    background-color: blueviolet;
+    margin: -4;
+    height: -4;
+    width: -4;
+
+
+}
+#box5{
+    background-color: orange;
+  margin: -2;
+    height: -2;
+    width: -2;
+}
+#box6{
+    background-color: red;
+   margin: 1;
+    height: 1;
+    width: 1;
+
+}
+#box7{
+    background-color: aqua;
+   margin: 2;
+    height: 2;
+    width: 2;
+}
+#box8{
+    background-color: green;
+   margin: 3;
+    height: 3;
+    width: 3;
+}
+#box9{
+    background-color: bisque;
+    margin: 4;
+    height: 4;
+    width: 4;
+}
+#box10{
+    background-color: gray;
+   
+    height: 20;
+    width: 20;
+    margin: 20;
+}
+#box11{
+    background-color: blueviolet;
+   
+    height: 18;
+    width: 18;
+    margin: 18;
+}
+#box12{
+    background-color: greenyellow;
+  margin: 17;
+    height: 17;
+    width: 17;
+}
+#box13{
+    background-color: aqua;
+   margin: 15;
+    height: 15;
+    width: 15;
+}
+#box14{
+    background-color: goldenrod;
+   margin: 14;
+    height: 14;
+    width: 14;
+
+}
+#box15{
+    background-color: antiquewhite;
+   margin: 13;
+    height: 13;
+    width: 13;
+}
+#box16{
+    background-color: beige;
+    margin: 12;
+    height: 12;
+    width: 12;
+}
+#box17{
+    background-color: aqua;
+   margin: 10;
+    height: 10;
+    width: 10;
+}
+#box18{
+    background-color: purple;
+   margin: 9;
+    height: 9;
+    width: 9;
+}
+#box19{
+    background-color: palevioletred;
+   margin: 7;
+    height: 7;
+    width: 7;
+}
+#box20{
+    background-color: brown;
+  margin: 5;
+    height: 5;
+    width: 5;
+}*/
+/*
+NAV{
+    height: 80PX;
+    background-color: black;
+}
+nav>h1{
+    float: left; line-height: 30;
+    margin: 30px;
+
+}
+nav>ul{
+    float: right;
+    line-height: 80px;
+    list-style: 30px;
+    font-weight: 900px;
+    a{
+        color:blue;
+        text-align: right;
+    }
+    padding-block-start: 30;
+
+
+}
+    */
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: aqua;
+        margin-top: 30px;
+        position:relative;
+        left: 10px;
+    }
+    .pst{
+        background-color: brown;
+        left: 10px;
+        position: fixed;
+        text-transform: capitalize;
+
+    }
+    .hy{
+        background-color: blue;
+    height: 100;
+    width: 100px;
+    position: fixed;
+    padding-right: 40px;
+    margin: 30px;
+    z-index: index 5;
+    }
+
+
+
